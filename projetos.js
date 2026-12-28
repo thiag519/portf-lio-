@@ -1,5 +1,18 @@
 const projetos = [
-  { id:1, 
+  {
+    id: 1,
+    titulo: 'Construtora Rocha Alfa',
+    imagem: 'projetos/Construtora-capa.png',
+    tecnologias: ['Vite', 'CSS', 'TypeScript', 'Tailwind CSS'],
+    descricao: [
+      'Desafio: Desenvolver um site institucional para uma construtora, com foco em apresentação de projetos, serviços e contato com clientes, utilizando tecnologias modernas de front-end.',
+      'Solução: Criação de uma aplicação web responsiva utilizando Vite para configuração do projeto, TypeScript para tipagem e organização do código, Tailwind CSS para estilização rápida e eficiente, garantindo um layout moderno e funcional.',
+      'Resultado: Entrega de um site institucional completo, com navegação intuitiva, apresentação clara dos serviços e projetos da construtora, além de um formulário de contato funcional. O projeto demonstra habilidades em desenvolvimento front-end moderno, boas práticas de codificação e atenção à experiência do usuário.'
+    ],
+    linkgit: 'https://github.com/thiag519',
+    linkdeploy: 'https://www.rochaalfa.com.br/'
+  },
+  { id:2, 
     titulo:'Salão de Beleza',
     imagem: 'projetos/Império-da-Beleza.PNG', 
     tecnologias: ['React', 'TypeScript', 'Next','Tailwind css'],
@@ -11,7 +24,7 @@ const projetos = [
     linkdeploy: 'https://salao-de-beleza-kappa.vercel.app/'
   },
   { 
-    id:2, 
+    id:3, 
     titulo:'Lista de Tarefas',
     imagem: 'projetos/Lista-de-Tarefas.PNG', 
     tecnologias: ['Lambda','AWS','JavaScript', 'Java'],
@@ -23,7 +36,7 @@ const projetos = [
     linkdeploy: 'https://tasks-front-dusky.vercel.app/'
   },
    { 
-    id:3, 
+    id:4, 
     titulo:'Envio de Email',
     imagem: 'projetos/Area-de-envio.PNG', 
     tecnologias: ['Node','TypeScript','API REST'],
@@ -35,7 +48,7 @@ const projetos = [
     linkdeploy: 'https://thiag519.github.io/portf-lio-/#footer-contact'
   },
  {
-    id: 4,
+    id: 5,
     titulo: 'Pizzaria',
     imagem: 'projetos/Pizzas.PNG',
     tecnologias: ['HTML', 'CSS', 'JavaScript'],
@@ -47,9 +60,10 @@ const projetos = [
     linkgit: 'https://github.com/thiag519/projeto_pizza.git',
     linkdeploy: 'https://thiag519.github.io/projeto_pizza/'
   }
+  
 ]
   /*
-  
+
    { 
     id:4, 
     titulo:'Urna Eletronica',
