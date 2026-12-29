@@ -835,7 +835,7 @@ nav a{
     justify-content: space-around;
     gap: 50px;
     overflow: hidden;
-    width:calc(4 * 500px) ;
+    width:calc(5 * 500px) ;
     height: 650px;
     /*grid-template-columns: repeat(3, 1fr);
     place-items: center;*/
@@ -1414,7 +1414,7 @@ footer .contact-area {
        justify-content: space-around;
        gap: 50px;
        overflow: hidden;
-       width: calc(4 * 420px);
+       width: calc(5 * 420px);
        height: 650px;
    }
     .area-skills-width:hover {
